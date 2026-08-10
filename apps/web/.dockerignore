@@ -1,0 +1,9 @@
+node_modules
+.npm-cache
+dist
+coverage
+*.tsbuildinfo
+NUL
+.env
+.env.*
+!.env.example

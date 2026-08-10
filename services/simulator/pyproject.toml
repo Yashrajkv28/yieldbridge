@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=75,<81"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yieldbridge-simulator"
+version = "0.1.0"
+description = "Fail-closed local simulator service foundation for YieldBridge"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+  "paho-mqtt>=2.1,<3",
+  "pydantic>=2.11,<3",
+  "pydantic-settings>=2.10,<3",
+  "yieldbridge-contracts==0.1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.4,<9"]
+
+[project.scripts]
+yieldbridge-simulator = "yieldbridge_simulator.service:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
